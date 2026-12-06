@@ -26,14 +26,6 @@ That question sits behind every turn in my path. I studied zoology and biotechno
   <li class="pf-tl-item pf-tl-edu">
     <div class="pf-tl-content">
       <span class="pf-tl-type">Education</span>
-      <div class="pf-tl-when">2013</div>
-      <p class="pf-tl-title">Honorary Diploma in Computer Applications</p>
-    <p class="pf-tl-text">An early start with computers, years before they became my main laboratory instrument.</p>
-    </div>
-  </li>
-  <li class="pf-tl-item pf-tl-edu">
-    <div class="pf-tl-content">
-      <span class="pf-tl-type">Education</span>
       <div class="pf-tl-when">2018 &ndash; 2021</div>
       <p class="pf-tl-title">B.Sc. Advanced Zoology and Biotechnology, The New College, Chennai</p>
     <p class="pf-tl-text">Where the curiosity got its first formal shape. I graduated in the top 5% of my class, on a full merit-cum-means scholarship.</p>
