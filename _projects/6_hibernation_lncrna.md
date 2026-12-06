@@ -14,8 +14,6 @@ toc:
   sidebar: left
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">Put a person on bed rest for a month and their muscles waste. An Arctic ground squirrel spends most of the winter barely moving, eating nothing, with a body temperature below freezing, and walks away in spring with its muscle intact. My dissertation asked whether <strong>long non-coding RNAs</strong> are part of how it does that.</p>
 
 <p class="pf-chips" style="display:flex"><span class="pf-chip">PG Diploma dissertation, SRM-DBT Platform</span> <span class="pf-chip">Supervisor: Dr. M. Parani</span> <span class="pf-chip">Jan&ndash;Jul 2025</span> <span class="pf-chip">University Gold Medal</span></p>

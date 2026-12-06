@@ -15,8 +15,6 @@ toc:
   sidebar: left
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">Before I analysed sequencing data I made the plates, did the staining and read the results. That is why I can tell when a pipeline's output is biologically implausible rather than merely unexpected. Every photograph on this page is my own, taken during my training placements; the diagrams and instrument drawings are mine too.</p>
 
 <div class="pf-tiles">

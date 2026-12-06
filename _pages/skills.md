@@ -9,8 +9,6 @@ toc:
   sidebar: left
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">A skill list is only worth reading if you can see where it was used. Below is what I work with, grouped by purpose, followed by the exact stack behind each project on this site.</p>
 
 <div class="pf-callout">

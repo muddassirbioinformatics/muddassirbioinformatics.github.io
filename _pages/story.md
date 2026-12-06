@@ -7,8 +7,6 @@ nav_order: 1
 description: Curiosity, a deliberate career pivot, and the bridge I built between the microbiology bench and genomic data.
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-quote">I have always wanted to understand how things work, and the most complex thing I know is the human body.</p>
 
 That question sits behind every turn in my path. I studied zoology and biotechnology to understand living systems, microbiology to understand the organisms that live in and around us, and genomics to read both at the level of DNA and RNA. Today I spend my days writing and validating pipelines for clinical sequencing data, but I still think like a microbiologist: every number on a report started as a sample in someone's hand.

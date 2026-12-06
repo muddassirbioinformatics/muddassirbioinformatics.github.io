@@ -14,8 +14,6 @@ toc:
   sidebar: left
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">In a clinical sample, the virus you are looking for might be one read in ten thousand; almost everything else is the patient. <strong>Moh_Vir</strong> strips away the human background, finds what virus is left, and then types it to the strain.</p>
 
 <p class="pf-chips" style="display:flex"><a class="pf-chip" href="https://github.com/muddassirbioinformatics/Moh_Vir"><i class="fa-brands fa-github"></i> github.com/muddassirbioinformatics/Moh_Vir</a> <span class="pf-chip">Shell, R, Python</span> <span class="pf-chip">GPL-3.0 licence</span></p>

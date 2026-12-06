@@ -14,8 +14,6 @@ toc:
   sidebar: left
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">Drug-susceptibility testing for tuberculosis by culture takes weeks, because the organism grows so slowly. The resistance is already written in the genome. <strong>Moh_MTB</strong> reads it: from paired-end FASTQ to a graded clinical report for 17 drugs.</p>
 
 <p class="pf-chips" style="display:flex"><a class="pf-chip" href="https://github.com/muddassirbioinformatics/Moh_MTB"><i class="fa-brands fa-github"></i> github.com/muddassirbioinformatics/Moh_MTB</a> <span class="pf-chip">Nextflow + Docker</span> <span class="pf-chip">MIT licence</span></p>

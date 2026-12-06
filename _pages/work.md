@@ -7,8 +7,6 @@ nav_order: 2
 description: Clinical metagenomics, pathogen genomics, human variant analysis and research projects, each with the methods, diagrams and results behind it.
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">I build, validate and run the analyses behind clinical decisions, and I use the same toolkit to ask research questions. Each card below opens a case study with the problem, my approach, diagrams of the pipeline and the results.</p>
 
 <p class="pf-kicker">Clinical metagenomics benchmarks, against characterised reference sets</p>

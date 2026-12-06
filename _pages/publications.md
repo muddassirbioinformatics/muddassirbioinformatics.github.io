@@ -7,8 +7,6 @@ nav_order: 6
 description: Manuscripts under peer review and in preparation, plus my dissertations.
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">I am a co-author on four manuscripts in progress, contributing the bioinformatic and metagenomic analysis. Full citations will replace these entries as each one is accepted.</p>
 
 <div class="pf-section">

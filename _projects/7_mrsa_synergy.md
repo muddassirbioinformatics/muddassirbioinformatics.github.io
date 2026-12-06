@@ -11,8 +11,6 @@ toc:
   sidebar: left
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">Every unnecessary milligram of an antibiotic is selection pressure for the next resistant strain. So instead of looking for a new drug, I asked a narrower question: can a second agent let an existing one work at a far smaller dose? Against MRSA, the answer was yes.</p>
 
 <p class="pf-chips" style="display:flex"><span class="pf-chip">M.Sc. Microbiology dissertation</span> <span class="pf-chip">Bharath Institute of Higher Education and Research</span> <span class="pf-chip">Guide: Dr. R. Senthil Kumaran</span> <span class="pf-chip">Jan &ndash; May 2024</span></p>

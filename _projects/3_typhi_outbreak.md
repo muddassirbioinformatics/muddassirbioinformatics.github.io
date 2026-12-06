@@ -14,8 +14,6 @@ toc:
   sidebar: left
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">When patients in one hospital fall ill with typhoid and one of them dies, two questions follow immediately: are these cases the same strain, and what is it resistant to? Genome sequencing answers both, and it answers them at a resolution that no phenotypic method can reach.</p>
 
 <div class="pf-callout">

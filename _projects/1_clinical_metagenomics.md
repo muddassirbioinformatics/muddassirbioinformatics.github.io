@@ -14,8 +14,6 @@ toc:
   sidebar: left
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">Culture finds what it is designed to grow. Sequencing everything in a sample finds what is actually there. I built and validated the in-house pipelines that let our laboratory do that for four groups of pathogens, and the portal that puts them in the hands of clinical staff.</p>
 
 ## The problem

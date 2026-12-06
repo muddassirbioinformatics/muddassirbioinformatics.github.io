@@ -14,8 +14,6 @@ toc:
   sidebar: left
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-lead">Finding the handful of meaningful differences between one person's genome and the reference is a well-trodden path, and that is exactly why it has to be walked carefully. I run the GATK Best Practices workflow from raw reads to an annotated, filtered variant list.</p>
 
 ## The workflow

@@ -22,8 +22,6 @@ latest_posts:
   enabled: false
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <div class="pf-hero-helix-wrap">
 <svg class="pf-hero-helix" viewBox="0 0 180 920" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
 <defs>

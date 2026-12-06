@@ -12,8 +12,6 @@ toc:
   sidebar: left
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
-
 <p class="pf-quote">How do a person's own genes and the microbes living in them together decide whether they stay healthy?</p>
 
 <p class="pf-lead">That is the question I want to spend my career on. It is not an abstract interest: it is the point where everything I have already done converges, and I am lucky enough to be sitting on both halves of the data needed to attack it.</p>
