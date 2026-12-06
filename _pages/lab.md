@@ -17,7 +17,7 @@ toc:
 
 <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url | bust_file_cache }}">
 
-<p class="pf-lead">Before I analysed sequencing data I made the plates, did the staining and read the results. That is why I can tell when a pipeline's output is biologically implausible rather than merely unexpected. The photographs on this page are my own, taken during my training placements.</p>
+<p class="pf-lead">Before I analysed sequencing data I made the plates, did the staining and read the results. That is why I can tell when a pipeline's output is biologically implausible rather than merely unexpected. Every photograph on this page is my own, taken during my training placements; the diagrams and instrument drawings are mine too.</p>
 
 <div class="pf-tiles">
   <div class="pf-tile"><p class="pf-tile-label">Laboratory placements</p><p class="pf-tile-value">4</p><p class="pf-tile-note">Hospital, food safety, molecular biology and industrial AMR</p></div>
@@ -128,6 +128,83 @@ flowchart TD
 <p>Shrimpex is a Chennai molecular biology company: it manufactures nucleic-acid extraction and viral transport kits, and runs primer synthesis and DNA sequencing as a service. That is a useful place to learn, because the work is the groundwork that every sequencing experiment rests on, done to a standard that paying customers check.</p>
 <p>This is where I learned to produce the kind of sample I now receive as a FASTQ file.</p>
 </div>
+
+<h3>The bench I worked at</h3>
+
+<div class="pf-figscroll">
+<svg class="pf-svg" viewBox="0 0 760 210" role="img" aria-labelledby="inT inD" style="max-width:760px">
+  <title id="inT">The three instruments used in this work</title>
+  <desc id="inD">Line illustrations of a benchtop microcentrifuge with its rotor and tube positions, a microvolume spectrophotometer with its hinged arm and sample pedestal, and a real-time PCR instrument with a sample block and a screen showing an amplification curve. Drawings, not photographs.</desc>
+  <g>
+    <title>Benchtop microcentrifuge</title>
+    <path d="M36,62 L24,26 A70,16 0 0 1 168,22 L186,56" class="ins-line" fill="none" stroke-width="2"/>
+    <ellipse cx="105" cy="26" rx="72" ry="15" class="ins-fill-soft" stroke-width="2"/>
+    <path d="M34,66 h142 a8,8 0 0 1 8,8 v62 a10,10 0 0 1 -10,10 h-138 a10,10 0 0 1 -10,-10 v-62 a8,8 0 0 1 8,-8 z" class="ins-fill" stroke-width="2"/>
+    <ellipse cx="105" cy="66" rx="71" ry="15" class="ins-fill-soft" stroke-width="2"/>
+    <ellipse cx="105" cy="66" rx="52" ry="11" class="ins-rotor" stroke-width="1.5"/>
+    <ellipse cx="65" cy="66" rx="5" ry="3.4" class="ins-tube"/>
+    <ellipse cx="81" cy="68" rx="5" ry="3.4" class="ins-tube"/>
+    <ellipse cx="97" cy="68" rx="5" ry="3.4" class="ins-tube"/>
+    <ellipse cx="113" cy="68" rx="5" ry="3.4" class="ins-tube"/>
+    <ellipse cx="129" cy="68" rx="5" ry="3.4" class="ins-tube"/>
+    <ellipse cx="145" cy="66" rx="5" ry="3.4" class="ins-tube"/>
+    <rect x="122" y="98" width="52" height="24" rx="3" class="ins-screen" stroke-width="1.5"/>
+    <line x1="130" y1="107" x2="158" y2="107" class="ins-line" stroke-width="2"/>
+    <line x1="130" y1="114" x2="146" y2="114" class="ins-line" stroke-width="2"/>
+    <circle cx="54" cy="110" r="9" class="ins-fill-soft" stroke-width="1.5"/>
+    <line x1="54" y1="110" x2="54" y2="103" class="ins-line" stroke-width="2"/>
+    <text x="105" y="168" text-anchor="middle" class="ink" font-size="12" font-weight="600">Benchtop microcentrifuge</text>
+    <text x="105" y="185" text-anchor="middle" class="muted" font-size="10.5">drives the lysate through the column</text>
+    <text x="105" y="199" text-anchor="middle" class="muted" font-size="10.5">at a set RCF</text>
+  </g>
+  <g>
+    <title>Microvolume spectrophotometer (NanoDrop type)</title>
+    <path d="M311,68 v-34 a10,10 0 0 1 10,-10 h40 a10,10 0 0 1 10,10 v10" class="ins-fill" stroke-width="2" fill="none"/>
+    <rect x="309" y="20" width="66" height="22" rx="7" class="ins-fill" stroke-width="2"/>
+    <path d="M291,70 h120 a10,10 0 0 1 10,10 v52 a10,10 0 0 1 -10,10 h-120 a10,10 0 0 1 -10,-10 v-52 a10,10 0 0 1 10,-10 z" class="ins-fill" stroke-width="2"/>
+    <rect x="333" y="60" width="18" height="12" rx="2" class="ins-fill-soft" stroke-width="1.5"/>
+    <path d="M342,46 c6,8 9,11 9,15 a9,9 0 0 1 -18,0 c0,-4 3,-7 9,-15 z" class="ins-drop"/>
+    <text x="363" y="56" class="muted" font-size="10">1 µl</text>
+    <rect x="299" y="84" width="104" height="44" rx="3" class="ins-screen" stroke-width="1.5"/>
+    <path d="M307,120 C325,120 327,94 341,94 C355,94 359,116 375,118 L395,119" class="ins-trace" fill="none" stroke-width="2"/>
+    <text x="351" y="140" text-anchor="middle" class="muted" font-size="9">A260 peak</text>
+    <text x="351" y="168" text-anchor="middle" class="ink" font-size="12" font-weight="600">Microvolume spectrophotometer</text>
+    <text x="351" y="185" text-anchor="middle" class="muted" font-size="10.5">concentration and purity from</text>
+    <text x="351" y="199" text-anchor="middle" class="muted" font-size="10.5">a single microlitre</text>
+  </g>
+  <g>
+    <title>Real-time PCR instrument</title>
+    <path d="M538,30 h150 a10,10 0 0 1 10,10 v96 a10,10 0 0 1 -10,10 h-150 a10,10 0 0 1 -10,-10 v-96 a10,10 0 0 1 10,-10 z" class="ins-fill" stroke-width="2"/>
+    <rect x="548" y="42" width="92" height="56" rx="3" class="ins-screen" stroke-width="1.5"/>
+    <line x1="554" y1="80" x2="634" y2="80" class="ins-grid" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M554,92 C578,92 582,90 590,74 C598,58 608,52 634,51" class="ins-trace" fill="none" stroke-width="2"/>
+    <circle cx="586" cy="80" r="3.2" class="ins-dot"/>
+    <text x="594" y="112" text-anchor="middle" class="muted" font-size="9">fluorescence vs cycle</text>
+    <rect x="650" y="46" width="40" height="86" rx="4" class="ins-fill-soft" stroke-width="1.5"/>
+    <circle cx="660" cy="56" r="3.4" class="ins-tube"/>
+    <circle cx="670" cy="56" r="3.4" class="ins-tube"/>
+    <circle cx="680" cy="56" r="3.4" class="ins-tube"/>
+    <circle cx="660" cy="72" r="3.4" class="ins-tube"/>
+    <circle cx="670" cy="72" r="3.4" class="ins-tube"/>
+    <circle cx="680" cy="72" r="3.4" class="ins-tube"/>
+    <circle cx="660" cy="88" r="3.4" class="ins-tube"/>
+    <circle cx="670" cy="88" r="3.4" class="ins-tube"/>
+    <circle cx="680" cy="88" r="3.4" class="ins-tube"/>
+    <circle cx="660" cy="104" r="3.4" class="ins-tube"/>
+    <circle cx="670" cy="104" r="3.4" class="ins-tube"/>
+    <circle cx="680" cy="104" r="3.4" class="ins-tube"/>
+    <circle cx="660" cy="120" r="3.4" class="ins-tube"/>
+    <circle cx="670" cy="120" r="3.4" class="ins-tube"/>
+    <circle cx="680" cy="120" r="3.4" class="ins-tube"/>
+    <text x="670" y="144" text-anchor="middle" class="muted" font-size="9">block</text>
+    <text x="614" y="168" text-anchor="middle" class="ink" font-size="12" font-weight="600">Real-time PCR instrument</text>
+    <text x="614" y="185" text-anchor="middle" class="muted" font-size="10.5">cycles the plate and reads</text>
+    <text x="614" y="199" text-anchor="middle" class="muted" font-size="10.5">fluorescence every cycle</text>
+  </g>
+</svg>
+</div>
+
+<p class="pf-note">Drawings, not photographs: I have no photographs from this placement, so rather than pass off someone else's instrument as mine, these are illustrations of the three machines the work ran on.</p>
 
 ### Extracting nucleic acid, and what the centrifuge is doing
 

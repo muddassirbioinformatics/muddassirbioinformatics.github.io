@@ -760,6 +760,42 @@ details.pf-details[open] > summary {
 .pf-svg .arrowhead {
   fill: var(--global-text-color-light);
 }
+/* instrument line illustrations */
+.pf-svg .ins-line {
+  stroke: var(--global-text-color-light);
+}
+.pf-svg .ins-fill {
+  fill: var(--pf-soft);
+  stroke: var(--global-text-color-light);
+}
+.pf-svg .ins-fill-soft {
+  fill: var(--global-bg-color);
+  stroke: var(--global-text-color-light);
+}
+.pf-svg .ins-rotor {
+  fill: none;
+  stroke: var(--global-text-color-light);
+}
+.pf-svg .ins-tube {
+  fill: var(--pf-cat-1);
+}
+.pf-svg .ins-screen {
+  fill: var(--global-bg-color);
+  stroke: var(--global-text-color-light);
+}
+.pf-svg .ins-trace {
+  stroke: var(--pf-cat-1);
+}
+.pf-svg .ins-grid {
+  stroke: var(--global-text-color-light);
+}
+.pf-svg .ins-drop {
+  fill: var(--pf-cat-1);
+  opacity: 0.75;
+}
+.pf-svg .ins-dot {
+  fill: var(--pf-cat-1);
+}
 /* ordinal ramp: more template = darker. Validated light and dark. */
 .pf-svg .ord-1 {
   stroke: var(--pf-ord-1);
