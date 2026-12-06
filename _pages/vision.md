@@ -26,7 +26,7 @@ Part of that difference is almost certainly written in the host genome, in the g
 
 <div class="pf-callout">
 <h4><i class="fa-solid fa-location-crosshairs"></i> Where I already am</h4>
-<p>At Anderson Diagnostics I run both human germline variant analysis and clinical metagenomics. That means the same cohorts can be looked at from both sides, and I have begun investigating associations between host genetic variation and microbiome composition to find host-genomic correlates of dysbiosis. It is exploratory, it is early, and it is the most interesting thing I do.</p>
+<p>At Anderson Diagnostics I already sit on both halves of this question, in the same clinical cohorts. See my <a href="{{ '/projects/human-variants/' | relative_url }}">human variant-calling work</a> for what that looks like in practice. What a PhD would give me is what the day job cannot: time to follow an association past its first correlation, test a mechanism rather than only observe a pattern, and validate a finding experimentally instead of leaving it computational.</p>
 </div>
 
 ## How everything so far feeds in
