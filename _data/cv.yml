@@ -187,13 +187,13 @@ cv:
         end_date: 2025-07
         highlights:
           - "Tested whether long non-coding RNAs regulate the transcriptional adaptations that protect skeletal muscle from disuse atrophy during hibernation."
-          - "Identified 19 differentially expressed lncRNA candidates between Summer Active and Late Torpor (mean log2FC beyond plus or minus 2), and a further 43 between Summer Active and Entering Torpor."
-          - "Predicted target genes by cis proximity, antisense overlap and same-strand overlap: transcripts up in torpor sit beside genes for mitochondrial fatty-acid oxidation and cytoskeletal integrity (ACAD10, DGKG, KATNB1, BMP7), those down beside genes for ubiquitination and biosynthesis (KLHL25, B3GALNT2, TMEM182)."
+          - "Recovered roughly 100 novel lncRNA candidates from the skeletal-muscle transcriptome, of which 19 were differentially expressed between Summer Active and Late Torpor (mean log2FC beyond plus or minus 2) and a further 43 between Summer Active and Entering Torpor."
+          - "Predicted protein-coding targets by cis proximity, antisense overlap and same-strand overlap: transcripts up in torpor sit beside genes for mitochondrial fatty-acid oxidation, oxidative-stress protection and cytoskeletal integrity (ACAD10, DGKG, TMBIM1, KATNB1, BMP7), those down beside genes for ubiquitination and biosynthesis (KLHL25, B3GALNT2, TMEM182)."
 
       - name: "Synergistic antimicrobial combinations against MRSA"
         summary: "M.Sc. dissertation, Bharath Institute of Higher Education and Research, with industrial AMR work at Avigen Biotech."
-        start_date: 2023-09
-        end_date: 2024-04
+        start_date: 2024-01
+        end_date: 2024-05
         highlights:
           - "Green-synthesised silver nanoparticles from Nigella sativa seed extract and confirmed them by UV-Vis absorbance at 450 nm, stable to day 5."
           - "Determined MIC for each agent and for the conjugate: linezolid alone reached 85.7% inhibition at 1.0 ul, while the 20:1 conjugate reached 88.4% at 1.5 ul, containing roughly fourteen times less linezolid."

@@ -63,7 +63,7 @@ That question sits behind every turn in my path. I studied zoology and biotechno
     <p class="pf-tl-title">Certificate in Cell Culture Technology (NPTEL)</p>
   </li>
   <li class="pf-tl-item pf-tl-research">
-    <div class="pf-tl-when">2023 &ndash; Apr 2024 <span class="pf-tl-type">Research</span></div>
+    <div class="pf-tl-when">Jan &ndash; May 2024 <span class="pf-tl-type">Research</span></div>
     <p class="pf-tl-title">M.Sc. dissertation: synergistic antimicrobials against MRSA</p>
     <p class="pf-tl-text">Green-synthesised silver nanoparticles from <em>Nigella sativa</em> seed and conjugated them with linezolid, so that roughly fourteen times less antibiotic achieved the same inhibition of a clinical MRSA isolate. Guided by Dr. R. Senthil Kumaran at BIHER, with industrial AMR work at Avigen Biotech (Feb&ndash;Mar 2024). <a href="{{ '/projects/mrsa-synergy/' | relative_url }}">Read the case study.</a></p>
   </li>

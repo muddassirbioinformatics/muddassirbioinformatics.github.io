@@ -99,7 +99,9 @@ html[data-theme="dark"] {
 /* ---------- stat tiles (label, value, note) ---------- */
 .pf-tiles {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  /* 150px keeps four tiles on one row inside the narrower content column of a
+     page that has the table-of-contents sidebar. */
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: var(--pf-gap);
   margin: 1.4rem 0 1.8rem;
 }
