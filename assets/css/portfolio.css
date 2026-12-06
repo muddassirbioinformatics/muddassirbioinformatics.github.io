@@ -23,6 +23,9 @@
   --pf-cat-3: #00b894;
   --pf-cat-4: #f2a600;
   --pf-good: #0aac23;
+  --pf-ord-1: #84b9f3;
+  --pf-ord-2: #257de0;
+  --pf-ord-3: #0f4a96;
 }
 
 html[data-theme="dark"] {
@@ -36,6 +39,9 @@ html[data-theme="dark"] {
   --pf-cat-2: #e76624;
   --pf-cat-3: #00a888;
   --pf-cat-4: #d28e05;
+  --pf-ord-1: #9dc8f7;
+  --pf-ord-2: #338ced;
+  --pf-ord-3: #1757ac;
 }
 
 /* ---------- typography helpers ---------- */
@@ -718,6 +724,49 @@ details.pf-details[open] > summary {
 }
 .pf-svg .mark-s1 {
   fill: var(--pf-cat-1);
+}
+.pf-svg .line-s2 {
+  stroke: var(--pf-cat-2);
+}
+/* spin-column schematic */
+.pf-svg .tube {
+  stroke: var(--global-text-color-light);
+}
+.pf-svg .liquid {
+  fill: var(--pf-ord-1);
+  opacity: 0.55;
+}
+.pf-svg .membrane {
+  stroke: var(--global-text-color-light);
+}
+.pf-svg .membrane-bound {
+  stroke: var(--pf-cat-1);
+}
+.pf-svg .waste {
+  fill: var(--global-text-color-light);
+  opacity: 0.35;
+}
+.pf-svg .arrowhead {
+  fill: var(--global-text-color-light);
+}
+/* ordinal ramp: more template = darker. Validated light and dark. */
+.pf-svg .ord-1 {
+  stroke: var(--pf-ord-1);
+}
+.pf-svg .ord-2 {
+  stroke: var(--pf-ord-2);
+}
+.pf-svg .ord-3 {
+  stroke: var(--pf-ord-3);
+}
+.pf-svg .ord-1-f {
+  fill: var(--pf-ord-1);
+}
+.pf-svg .ord-2-f {
+  fill: var(--pf-ord-2);
+}
+.pf-svg .ord-3-f {
+  fill: var(--pf-ord-3);
 }
 
 /* ---------- checkerboard schematic ---------- */

@@ -70,7 +70,7 @@ That question sits behind every turn in my path. I studied zoology and biotechno
   <li class="pf-tl-item pf-tl-research">
     <div class="pf-tl-when">May 2024 <span class="pf-tl-type">Training</span></div>
     <p class="pf-tl-title">Molecular biology internship, Shrimpex Biotech Services, Chennai</p>
-    <p class="pf-tl-text">The molecular skills that sit directly upstream of every pipeline I now write.</p>
+    <p class="pf-tl-text">A month at a molecular biology kit and sequencing-services company, learning the steps that sit directly upstream of every pipeline I now write: silica spin-column nucleic-acid extraction, using a benchtop centrifuge properly, NanoDrop purity checks, RT-qPCR with SYBR Green, primer optimisation and Sanger sequencing preparation. <a href="{{ '/lab/#molecular' | relative_url }}">The methods, with diagrams, are on the lab bench page.</a></p>
   </li>
   <li class="pf-tl-item pf-tl-award">
     <div class="pf-tl-when">May 2024 <span class="pf-tl-type">Recognition</span></div>
