@@ -111,7 +111,7 @@ toc:
 <span class="pf-kicker">Languages</span>
 <h2>Languages I speak</h2>
 <ul class="pf-chips">
-  <li>English &mdash; professional working proficiency</li><li>Tamil &mdash; native</li><li>Urdu &mdash; native</li>
+  <li>Urdu &mdash; mother tongue</li><li>Tamil &mdash; native</li><li>English &mdash; professional working proficiency</li>
 </ul>
 </div>
 
