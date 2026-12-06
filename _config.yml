@@ -97,7 +97,7 @@ al_folio:
 
 navbar_fixed: true
 footer_fixed: true
-search_enabled: true
+search_enabled: false # no blog/publications volume yet to justify a search palette; removes "ctrl k" from the navbar
 socials_in_search: true
 posts_in_search: true
 bib_search: true
@@ -535,7 +535,10 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      # Source Sans 3 (body) and Fraunces (display, for h1/h2 and the nav wordmark only) are
+      # the site's own type pairing, loaded alongside al-folio's defaults rather than instead
+      # of them, since other gem features may still expect Roboto or Material Icons to exist.
+      fonts: "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@300;400;500;700&family=Material+Icons&family=Source+Sans+3:wght@400;500;600;700&family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&display=swap"
   highlightjs:
     integrity:
       css:

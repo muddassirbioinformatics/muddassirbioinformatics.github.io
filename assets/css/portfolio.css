@@ -6,6 +6,76 @@
    data-viz palette (slot 1 blue; red/blue polarity pair), stepped for each mode.
    --------------------------------------------------------------------------- */
 
+/* -----------------------------------------------------------------------
+   Site identity: the theme accent and the type pairing.
+
+   al-folio's own --global-theme-color ships as a demo purple (light) / cyan
+   (dark). Every pf- component already reads its accent from that one
+   variable, so leaving it unset meant the hand-built pieces (status pill,
+   stat-tile icons, callout borders, badges) rendered in a colour unrelated
+   to the data-viz palette the charts use. Overriding it here, once, is what
+   actually unifies the site; nothing else below needs to change to pick it
+   up. The new value is a validated step of the same sequential blue ramp
+   the charts already use (see the dataviz skill's palette.md), chosen for
+   AA text contrast: #1b64be on white is 5.8:1, #338ced on the dark card
+   background is 5.0:1 (both clear the 4.5:1 floor for body-sized text).
+   The colour variables themselves are set in main.css (compiled from the
+   theme's plain, unlayered Sass), which this stylesheet's <link> loads
+   after, so a same-specificity :root/html[data-theme] rule already wins on
+   source order; !important is kept only as cheap insurance against a
+   future gem update changing that.
+
+   Typography: al-folio's compiled Tailwind layer sets body to Roboto at
+   weight 300 and headings to `font-family: inherit`, both as plain (not
+   `!important`) rules inside `@layer base`. Because that's a native CSS
+   cascade layer and this stylesheet is not layered, an unlayered rule here
+   beats it regardless of selector specificity or load order, so a plain
+   `body { font-family: ... }` below is enough to override it. Fraunces is
+   used only for h1/h2 and the nav wordmark -- the one deliberate display
+   choice -- so that every smaller heading (card titles, CV sections) stays
+   in the calmer body face instead of competing with it.
+   ----------------------------------------------------------------------- */
+
+:root {
+  --global-theme-color: #1b64be !important;
+  --global-hover-color: #1b64be !important;
+}
+html[data-theme="dark"] {
+  --global-theme-color: #338ced !important;
+  --global-hover-color: #338ced !important;
+}
+
+body {
+  font-family:
+    "Source Sans 3",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+}
+
+h1,
+h2 {
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.navbar-brand {
+  font-family: "Fraunces", Georgia, "Times New Roman", serif;
+}
+
 :root {
   --pf-radius: 14px;
   --pf-gap: 1rem;
