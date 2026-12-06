@@ -1,189 +1,228 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Mohammed Muddassir Iqbal
+  label: Bioinformatician and Microbiologist
+  email: mohammedmuddassir234@gmail.com
+  location: Chennai, India
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: >
+    Bioinformatician with wet-lab training in molecular microbiology, working at the interface of human genetic
+    variation, the microbiome and infectious-disease genomics. I combine human germline variant analysis, pathogen
+    whole-genome sequencing, metagenomics and transcriptomics to ask how host genotype and microbial community
+    structure together shape health and disease. Two-time University Gold Medalist. Open to PhD positions and to
+    research and development roles in genomics.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: muddassirbioinformatics
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: muddassir786
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: SRM Institute of Science and Technology, Kattankulathur
+        location: Chengalpattu, India
+        url: https://www.srmist.edu.in/
+        area: Advanced Life Science Technology
+        studyType: Postgraduate Diploma
+        start_date: 2024-10
+        end_date: 2025-07
+        score: "CGPA 8.83/10 — University Gold Medalist"
+        courses: "Genomics, Proteomics, Biochemical Techniques"
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Dissertation: Profiling lncRNA-associated transcriptomic changes in skeletal muscle of the Arctic ground squirrel (Urocitellus parryii), under Dr. M. Parani."
+          - "Built a full lncRNA discovery pipeline for a non-model species: HISAT2, StringTie, FEELnc and CPC2 consensus filtering, edgeR and BEDTools target prediction."
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Bharath Institute of Science and Technology
+        location: Chennai, India
+        area: Microbiology
+        studyType: M.Sc.
+        start_date: 2022-10
+        end_date: 2024-05
+        score: "CGPA 9.11/10 — University Gold Medalist"
+        courses: "Molecular Diagnostics, rDNA Technology, Biochemistry, Medical Microbiology, Computational Biology"
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Dissertation: Synergistic combination of antimicrobial agents to prevent resistance in MRSA, under Dr. R. Senthil Kumaran."
+          - "Green-synthesised silver nanoparticles from Nigella sativa seed and conjugated them with linezolid, reaching 88% inhibition of a clinical MRSA isolate with roughly fourteen times less antibiotic."
+
+      - institution: The New College, Chennai
+        location: Chennai, India
+        area: Advanced Zoology and Biotechnology
+        studyType: B.Sc.
+        start_date: 2018-07
+        end_date: 2021-04
+        score: "CGPA 7.9/10 — top 5% of class"
+        courses: "Genetics and Evolution, Developmental Biology and Immunology, Biotechnology and Biostatistics, Cell and Molecular Biology, Biophysics, Statistical Methods"
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Anderson Diagnostics and Labs
+        position: Junior Bioinformatician
+        location: Chennai, India
+        start_date: 2026-02
+        summary: Clinical genomics, metagenomics and genomic epidemiology.
         highlights:
-          - Relativity
-          - Description 2.
+          - "Built and validated in-house clinical metagenomic pipelines for short-read (amplicon and shotgun) and long-read data across bacterial (16S rRNA), fungal (ITS), viral and parasitic targets, benchmarked against characterised reference sets at 100% (viral), 92% (bacterial), 90% (parasite) and 85% (ITS)."
+          - "Developed a short-read whole-genome sequencing pipeline for Mycobacterium tuberculosis: read QC, mapping to H37Rv, variant calling, lineage assignment and genotypic drug-resistance prediction for 17 drugs against the WHO 2023 catalogue."
+          - "Investigated a fatal hospital outbreak of Salmonella enterica serovar Typhi by genotyping, core-genome MLST, cgLIN code assignment and AMR gene profiling."
+          - "Ran human germline variant analysis following GATK Best Practices, from FASTQ through BWA-MEM alignment, duplicate marking and BQSR to HaplotypeCaller, VCF filtering and functional annotation."
+          - "Investigating associations between host genetic variation and microbiome composition across clinical cohorts to identify host-genomic correlates of dysbiosis."
+          - "Designed and curated a clinical database for endometrial microbiome and reproductive diagnostics, and developed an RNA-Seq-based screening assay for infertility evaluation."
+          - "Orchestrated the pipelines in Nextflow and containerised them with Docker for reproducible, scalable execution; built a web-based metataxonomic portal automating FASTQ-to-report analysis."
+          - "Performed plant plastome assembly and phylogenomic analysis."
+          - "Introduced generative AI tooling into pipeline development and troubleshooting."
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Episource Pvt Ltd
+        position: Junior Medical Coder
+        location: Chennai, India
+        start_date: 2021-08
+        end_date: 2022-05
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - "Coded high volumes of patient medical records with 100% adherence to HIPAA guidelines, building the precision and documentation discipline later applied to clinical bioinformatics reporting."
+          - "Received the company's Emerging Employee Award (2021)."
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Human genomics
+        icon: fa-solid fa-dna
+        keywords: "GATK Best Practices, FASTQ to BAM to VCF, BWA-MEM, duplicate marking, BQSR, HaplotypeCaller, VCF filtering, variant annotation"
+      - name: Microbial genomics and metagenomics
+        icon: fa-solid fa-bacterium
+        keywords: "Bacterial WGS, M. tuberculosis lineage and drug-resistance profiling, cgMLST, cgLIN, AMR gene detection, 16S rRNA and ITS metataxonomics (short and long read), shotgun metagenomics, viral and parasite metagenomics, plastome assembly, phylogenomics"
+      - name: Transcriptomics
+        icon: fa-solid fa-chart-line
+        keywords: "RNA-Seq, differential gene expression, lncRNA discovery, HISAT2, StringTie, featureCounts, gffcompare, FEELnc, CPC2, edgeR, BEDTools"
+      - name: Workflows and engineering
+        icon: fa-solid fa-gears
+        keywords: "Linux, Bash, Nextflow, Docker, conda, Git, Python, R, fastp, FastQC, Trimmomatic, SAMtools, Qualimap, web reporting portals"
+      - name: Molecular biology and diagnostics
+        icon: fa-solid fa-flask
+        keywords: "RT-qPCR, PCR, primer design, Sanger sequencing, DNA/RNA extraction, NanoDrop QC, gel electrophoresis, SDS-PAGE, pathogen identification, antibiotic susceptibility testing, MIC studies, food microbiology (ISO, HACCP)"
 
-    Languages:
-      - name: German
-        summary: "Native speaker"
+    Volunteer:
+      - company: Shrimpex Biotech Services
+        position: Molecular biology internship
+        location: Chennai, India
+        start_date: 2024-05
+        end_date: 2024-05
+        highlights:
+          - "Nucleic-acid extraction, NanoDrop quantification, conventional PCR and RT-qPCR, primer optimisation and Sanger sequencing preparation."
 
-      - name: English
-        summary: "Fluent"
+      - company: Avigen Biotech
+        position: Industrial M.Sc. thesis placement
+        location: Chennai, India
+        start_date: 2024-02
+        end_date: 2024-03
+        highlights:
+          - "Antimicrobial resistance work: culturing, UV spectrophotometry and MIC studies."
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - company: Eco Tech Labs Pvt Ltd
+        position: Food microbiology internship
+        location: Chennai, India
+        start_date: 2023-08
+        end_date: 2023-08
+        highlights:
+          - "Detection, enumeration and MPN testing of food samples under ISO 4833, 6887, 7218, 11133 and 21528, IS and HACCP standards in an NABL-accredited laboratory."
+
+      - company: St. Thomas Hospital
+        position: Clinical microbiology internship
+        location: Chennai, India
+        start_date: 2023-02
+        end_date: 2023-03
+        highlights:
+          - "Culture and identification, Gram staining, biochemical tests (TSI, urease, citrate, indole, catalase, oxidase, coagulase) and antibiotic susceptibility testing on Mueller-Hinton agar."
+          - "Clinical biochemistry and haematology: complete blood counts, serum and thyroid chemistry, urinalysis and CRP."
+
+    Publications:
+      - title: "Outbreak Genomic Epidemiology of Fatal Salmonella enterica serovar Typhi: Genotyping, Core-Genome MLST (cgMLST), cgLIN Coding, and Resistome Profiling"
+        authors:
+          - Mohammed Muddassir Iqbal (co-author)
+        publisher: Manuscript in preparation
+        releaseDate: 2026
+        summary: "My contribution: genotyping, cgMLST allele calling, cgLIN code assignment and AMR gene characterisation."
+
+      - title: "Three manuscripts under editorial peer review"
+        authors:
+          - Mohammed Muddassir Iqbal (co-author)
+        publisher: Under review
+        releaseDate: 2026
+        summary: Co-author on three manuscripts, contributing bioinformatic and metagenomic analysis. Titles to be added upon acceptance.
+
+    Awards:
+      - title: Watson Impact Scholarship for Excellence
+        date: 2025
+        awarder: Biotecnika
+      - title: University Gold Medal, Postgraduate Diploma in Advanced Life Science Technology
+        date: 2025
+        awarder: SRM Institute of Science and Technology
+      - title: University Gold Medal, M.Sc. Microbiology
+        date: 2024
+        awarder: Bharath Institute of Science and Technology
+      - title: Ameerunissa Merit-cum-Means Scholarship (partial coverage)
+        date: 2022
+        awarder: Master's studies
+      - title: Emerging Employee Award
+        date: 2021
+        awarder: Episource Pvt Ltd
+      - title: Ameerunissa Merit-cum-Means Scholarship (full coverage)
+        date: 2018
+        awarder: Bachelor's studies
 
     Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+      - name: Certification in Next-Generation Sequencing
+        date: 2025
+        icon: fa-solid fa-dna
+      - name: Certificate in Cell Culture Technology
+        date: 2023
+        issuer: NPTEL
+        icon: fa-solid fa-flask-vial
+      - name: Diploma in Medical Laboratory Technology
+        date: 2019
+        icon: fa-solid fa-microscope
+      - name: Honorary Diploma in Computer Applications
+        date: 2013
+        icon: fa-solid fa-laptop
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+      - name: "lncRNA-associated transcriptomic adaptation during hibernation"
+        summary: "PG Diploma dissertation, SRM-DBT Platform. Arctic ground squirrel (Urocitellus parryii) skeletal muscle, RNA-Seq."
+        start_date: 2025-01
+        end_date: 2025-07
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - "Tested whether long non-coding RNAs regulate the transcriptional adaptations that protect skeletal muscle from disuse atrophy during hibernation."
+          - "Identified 19 differentially expressed lncRNA candidates between Summer Active and Late Torpor (mean log2FC beyond plus or minus 2), and a further 43 between Summer Active and Entering Torpor."
+          - "Predicted target genes by cis proximity, antisense overlap and same-strand overlap: transcripts up in torpor sit beside genes for mitochondrial fatty-acid oxidation and cytoskeletal integrity (ACAD10, DGKG, KATNB1, BMP7), those down beside genes for ubiquitination and biosynthesis (KLHL25, B3GALNT2, TMEM182)."
+
+      - name: "Synergistic antimicrobial combinations against MRSA"
+        summary: "M.Sc. dissertation, Bharath Institute of Higher Education and Research, with industrial AMR work at Avigen Biotech."
+        start_date: 2023-09
+        end_date: 2024-04
+        highlights:
+          - "Green-synthesised silver nanoparticles from Nigella sativa seed extract and confirmed them by UV-Vis absorbance at 450 nm, stable to day 5."
+          - "Determined MIC for each agent and for the conjugate: linezolid alone reached 85.7% inhibition at 1.0 ul, while the 20:1 conjugate reached 88.4% at 1.5 ul, containing roughly fourteen times less linezolid."
+
+      - name: Moh_MTB — whole-genome TB drug-resistance pipeline
+        summary: "Nextflow pipeline taking paired-end FASTQ from a cultured M. tuberculosis isolate to a clinical report grading 17 drugs against the WHO 2023 mutation catalogue, with species check, lineage and spoligotype, mixed-infection detection, WHO category and optional transmission relatedness. MIT licence."
+        start_date: 2026
+        highlights:
+          - "github.com/muddassirbioinformatics/Moh_MTB"
+      - name: Moh_Vir — human virus detection pipeline
+        summary: "Host depletion, reference-based viral mapping, de novo assembly and strain-level typing for paired-end NGS data. A local port of ezVIR2 (Zdobnov lab, University of Geneva); GPL-3.0."
+        start_date: 2026
+        highlights:
+          - "github.com/muddassirbioinformatics/Moh_Vir"
+
+    Interests:
+      - name: Research interests
+        icon: fa-solid fa-microscope
+        keywords: "Host-microbiome interaction, Regulatory genomics, Gut microbiome, Translational research, Human genetics, Infectious-disease genomics, Musculoskeletal biology"
+
+    Languages:
+      - name: English
+        summary: "Professional working proficiency"
+      - name: Tamil
+        summary: "Native speaker"
+      - name: Urdu
+        summary: "Native speaker"
 
     References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Available on request
+        icon: fa-solid fa-user-tie
+        reference: "Referee details are available on request; please contact me by email."
