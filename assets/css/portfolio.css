@@ -290,10 +290,13 @@ a.pf-card:focus-visible {
   background: var(--pf-tl-color);
 }
 .pf-timeline {
-  /* Two lanes either side of a centred rail: Education in the left lane,
-     every other kind of entry in the right lane, so the two are told apart
-     by which side they are on rather than only by the pill's wording. */
-  --pf-tl-gutter: 1.6rem;
+  /* Three columns per row: the type label, a dot/rail gutter, the body.
+     The rail's x-position is one variable, shared by the rail itself and
+     by every dot, so the column widths only need to agree once. */
+  --pf-tl-label-w: 6.2rem;
+  --pf-tl-gap: 0.9rem;
+  --pf-tl-dot-w: 1.2rem;
+  --pf-tl-rail-x: calc(var(--pf-tl-label-w) + var(--pf-tl-gap) + var(--pf-tl-dot-w) / 2);
   position: relative;
   margin: 1.3rem 0 2rem;
   padding: 0;
@@ -302,7 +305,7 @@ a.pf-card:focus-visible {
 .pf-timeline::before {
   content: "";
   position: absolute;
-  left: 50%;
+  left: var(--pf-tl-rail-x);
   top: 0.4rem;
   bottom: 0.4rem;
   width: 2px;
@@ -311,13 +314,14 @@ a.pf-card:focus-visible {
 .pf-tl-item {
   position: relative;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: var(--pf-tl-label-w) var(--pf-tl-dot-w) 1fr;
+  column-gap: var(--pf-tl-gap);
   margin: 0 0 1.2rem;
 }
 .pf-tl-item::before {
   content: "";
   position: absolute;
-  left: 50%;
+  left: var(--pf-tl-rail-x);
   top: 0.32rem;
   transform: translateX(-50%);
   width: 0.85rem;
@@ -325,7 +329,6 @@ a.pf-card:focus-visible {
   border-radius: 50%;
   background: var(--pf-tl-color);
   box-shadow: 0 0 0 3px var(--global-bg-color);
-  z-index: 1;
 }
 .pf-tl-edu {
   --pf-tl-color: var(--pf-cat-1);
@@ -339,38 +342,42 @@ a.pf-card:focus-visible {
 .pf-tl-award {
   --pf-tl-color: var(--pf-cat-4);
 }
-/* Education lane: left column, text held clear of the rail by the gutter. */
-.pf-tl-edu > .pf-tl-content {
+.pf-tl-item > .pf-tl-type {
   grid-column: 1;
-  padding-right: var(--pf-tl-gutter);
-}
-/* Everything that is not Education: right column, same gutter on the other side. */
-.pf-tl-item:not(.pf-tl-edu) > .pf-tl-content {
-  grid-column: 2;
-  padding-left: var(--pf-tl-gutter);
-}
-.pf-tl-content {
-  min-width: 0;
+  justify-self: end;
+  /* Centred against the whole entry (date + title + text), not pinned to
+     the first line, so it sits level with the writing next to it even
+     when that writing runs to two or three lines. */
   align-self: center;
+  text-align: right;
 }
-@media (max-width: 680px) {
-  /* The two lanes would squeeze each entry into roughly a third of the
-     screen, so below this width every entry collapses into one column,
-     in order, with the dot at the left edge instead of the centre. */
-  .pf-timeline::before {
-    left: 0.42rem;
+.pf-tl-body {
+  grid-column: 3;
+  min-width: 0;
+}
+@media (max-width: 560px) {
+  /* The label column would crowd a phone-width line, so it moves above the
+     date instead of beside the rail; the dot stays put, at the left edge. */
+  .pf-timeline {
+    --pf-tl-label-w: 0rem;
+    --pf-tl-gap: 0rem;
+    --pf-tl-rail-x: calc(var(--pf-tl-dot-w) / 2);
   }
   .pf-tl-item {
-    grid-template-columns: 1fr;
+    grid-template-columns: var(--pf-tl-dot-w) 1fr;
+    padding-left: 0;
   }
-  .pf-tl-item::before {
-    left: 0.42rem;
+  .pf-tl-item > .pf-tl-type {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: start;
+    text-align: left;
+    margin-top: 0;
+    margin-bottom: 0.2rem;
   }
-  .pf-tl-edu > .pf-tl-content,
-  .pf-tl-item:not(.pf-tl-edu) > .pf-tl-content {
-    grid-column: 1;
-    padding-left: 1.7rem;
-    padding-right: 0;
+  .pf-tl-body {
+    grid-column: 2;
+    grid-row: 2;
   }
 }
 .pf-tl-when {

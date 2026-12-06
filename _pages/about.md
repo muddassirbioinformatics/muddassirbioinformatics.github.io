@@ -102,34 +102,34 @@ I have always wanted to know _how things work_, and nothing is more intricately 
 <h2>Recent milestones</h2>
 <ul class="pf-timeline">
   <li class="pf-tl-item pf-tl-research">
-    <div class="pf-tl-content">
+    <div class="pf-tl-body">
       <div class="pf-tl-when">Nov 2026</div>
     <p class="pf-tl-title">Released two open-source pipelines on GitHub</p>
     <p class="pf-tl-text"><a href="{{ '/projects/tb-wgs-pipeline/' | relative_url }}">Moh_MTB</a> (TB drug resistance from whole genomes) and <a href="{{ '/projects/viral-metagenomics/' | relative_url }}">Moh_Vir</a> (human virus detection from NGS data).</p>
     </div>
   </li>
   <li class="pf-tl-item pf-tl-work">
-    <div class="pf-tl-content">
+    <div class="pf-tl-body">
       <div class="pf-tl-when">Feb 2026</div>
     <p class="pf-tl-title">Joined Anderson Diagnostics and Labs as Junior Bioinformatician</p>
     <p class="pf-tl-text">Clinical metagenomics, pathogen genomics, human germline variant analysis and outbreak investigation.</p>
     </div>
   </li>
   <li class="pf-tl-item pf-tl-award">
-    <div class="pf-tl-content">
+    <div class="pf-tl-body">
       <div class="pf-tl-when">2025&ndash;26</div>
     <p class="pf-tl-title">Watson Impact Scholarship for Excellence (Biotecnika)</p>
     </div>
   </li>
   <li class="pf-tl-item pf-tl-edu">
-    <div class="pf-tl-content">
+    <div class="pf-tl-body">
       <div class="pf-tl-when">Jul 2025</div>
     <p class="pf-tl-title">PG Diploma in Advanced Life Science Technology, University Gold Medal</p>
     <p class="pf-tl-text">SRM Institute of Science and Technology. Dissertation on <a href="{{ '/projects/hibernation-lncrna/' | relative_url }}">long non-coding RNAs in hibernating muscle</a>.</p>
     </div>
   </li>
   <li class="pf-tl-item pf-tl-edu">
-    <div class="pf-tl-content">
+    <div class="pf-tl-body">
       <div class="pf-tl-when">May 2024</div>
     <p class="pf-tl-title">M.Sc. Microbiology, University Gold Medal</p>
     <p class="pf-tl-text">Bharath Institute of Science and Technology, Chennai (CGPA 9.11/10).</p>
