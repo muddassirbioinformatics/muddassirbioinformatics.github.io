@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: publications
 nav: true
-nav_order: 5
+nav_order: 6
 description: Manuscripts under peer review and in preparation, plus my dissertations.
 ---
 

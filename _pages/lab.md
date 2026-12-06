@@ -3,7 +3,7 @@ layout: page
 title: lab bench
 permalink: /lab/
 nav: true
-nav_order: 3
+nav_order: 4
 description: "Where I learned what the data mean: clinical microbiology, food safety testing and molecular biology, with photographs from my own training."
 images:
   compare: false
@@ -141,7 +141,4 @@ flowchart TD
 </div>
 </div>
 
-<div class="pf-callout">
-<h4><i class="fa-solid fa-link"></i> Why this page exists</h4>
-<p>Plenty of bioinformaticians have never held a plate, and plenty of microbiologists have never written a pipeline. Having done both, I read a taxonomic profile with the sample preparation in mind, and I design reports for the people who will act on them. <a href="{{ '/work/' | relative_url }}">See how that shows up in my computational work &rarr;</a></p>
-</div>
+<p class="pf-small"><a href="{{ '/work/' | relative_url }}">See how this training shows up in my computational work &rarr;</a></p>

@@ -93,26 +93,8 @@ description: Clinical metagenomics, pathogen genomics, human variant analysis an
 
 <div class="pf-section" id="toolbox">
 <span class="pf-kicker">Skills</span>
-<h2>Toolbox</h2>
-<p>Grouped the way I use them. The case studies show which tools went into which project.</p>
-<div class="pf-grid pf-grid-2">
-  <div class="pf-card">
-    <h4><i class="fa-solid fa-gears"></i> Workflows and engineering</h4>
-    <ul class="pf-chips"><li>Linux / Bash</li><li>Nextflow</li><li>Docker</li><li>conda</li><li>Python</li><li>R</li><li>Git and GitHub</li><li>Web reporting portals</li><li>AI-assisted development</li></ul>
-  </div>
-  <div class="pf-card">
-    <h4><i class="fa-solid fa-bacteria"></i> Microbial genomics and metagenomics</h4>
-    <ul class="pf-chips"><li>16S rRNA metataxonomics</li><li>ITS metataxonomics</li><li>Short and long reads</li><li>Shotgun metagenomics</li><li>Viral and parasite metagenomics</li><li>Bacterial WGS</li><li>TB lineage and drug resistance</li><li>cgMLST and cgLIN</li><li>AMR gene detection</li><li>Plastome assembly and phylogenomics</li></ul>
-  </div>
-  <div class="pf-card">
-    <h4><i class="fa-solid fa-dna"></i> Human genomics and transcriptomics</h4>
-    <ul class="pf-chips"><li>GATK Best Practices</li><li>FASTQ &rarr; BAM &rarr; VCF</li><li>Variant filtering and annotation</li><li>RNA-Seq and DGE</li><li>lncRNA discovery</li><li>fastp</li><li>FastQC</li><li>Trimmomatic</li><li>BWA-MEM</li><li>SAMtools</li><li>HISAT2</li><li>StringTie</li><li>featureCounts</li><li>edgeR</li><li>FEELnc</li><li>CPC2</li><li>GffCompare</li><li>BEDTools</li><li>Qualimap</li></ul>
-  </div>
-  <div class="pf-card">
-    <h4><i class="fa-solid fa-flask"></i> Wet lab and diagnostics</h4>
-    <ul class="pf-chips"><li>RT-qPCR and PCR</li><li>Primer design</li><li>Sanger sequencing</li><li>DNA/RNA extraction</li><li>NanoDrop QC</li><li>Gel electrophoresis</li><li>SDS-PAGE</li><li>Protein isolation</li><li>Cryostat handling</li><li>Culture and identification</li><li>Antibiotic susceptibility testing</li><li>MIC and checkerboard assays</li><li>Food microbiology (ISO, HACCP)</li></ul>
-  </div>
-</div>
+<h2>The tools behind this work</h2>
+<p>Each case study above names the stack it used. For the full list, grouped by what it is for and cross-referenced to the project it was used on, see the <a href="{{ '/skills/' | relative_url }}">skills page</a>.</p>
 </div>
 
 <div class="pf-section" id="also">

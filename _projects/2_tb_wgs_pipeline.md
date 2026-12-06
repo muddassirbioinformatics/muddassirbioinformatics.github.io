@@ -89,12 +89,4 @@ For each sample the pipeline reports:
 <p>The WHO catalogue grades mutations by confidence, from "associated with resistance" down to "not associated". The pipeline rebuilds its lookup tables from the published catalogue with <code>bin/build_who_tables.py</code> rather than hard-coding a mutation list, so that a catalogue update is a rebuild rather than a rewrite. Variants that are not in the catalogue are reported as variants of uncertain significance instead of being silently dropped, and <code>tools/export_variants.sh</code> can export every variant of every sample for review.</p>
 </details>
 
-## What I learned building it
-
-<div class="pf-grid">
-  <div class="pf-card"><h4>Clinical software needs a paper trail</h4><p>Each step writes its own summary and report, so any call can be traced back to the evidence behind it.</p></div>
-  <div class="pf-card"><h4>Reference data are part of the software</h4><p>Pinning database versions matters as much as pinning tool versions; a catalogue change silently alters results otherwise.</p></div>
-  <div class="pf-card"><h4>Say what is not validated</h4><p>The banner and the provisional-threshold markers are deliberate. Overstating readiness is the real risk in diagnostics.</p></div>
-</div>
-
 <p class="pf-small"><a href="{{ '/work/' | relative_url }}">&larr; Back to all work</a></p>

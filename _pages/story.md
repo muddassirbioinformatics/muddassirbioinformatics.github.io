@@ -31,7 +31,7 @@ That question sits behind every turn in my path. I studied zoology and biotechno
   <li class="pf-tl-item pf-tl-edu">
     <div class="pf-tl-when">2018 &ndash; 2021 <span class="pf-tl-type">Education</span></div>
     <p class="pf-tl-title">B.Sc. Advanced Zoology and Biotechnology, The New College, Chennai</p>
-    <p class="pf-tl-text">Genetics and evolution, immunology, cell and molecular biology, biophysics and biostatistics. I graduated in the top 5% of my class (CGPA 7.9/10), supported by a full Ameerunissa Merit-cum-Means Scholarship.</p>
+    <p class="pf-tl-text">Where the curiosity got its first formal shape. I graduated in the top 5% of my class, on a full merit-cum-means scholarship.</p>
   </li>
   <li class="pf-tl-item pf-tl-edu">
     <div class="pf-tl-when">2019 <span class="pf-tl-type">Education</span></div>
@@ -46,17 +46,17 @@ That question sits behind every turn in my path. I studied zoology and biotechno
   <li class="pf-tl-item pf-tl-edu">
     <div class="pf-tl-when">2022 &ndash; 2024 <span class="pf-tl-type">Education</span></div>
     <p class="pf-tl-title">M.Sc. Microbiology, Bharath Institute of Science and Technology, Chennai</p>
-    <p class="pf-tl-text">Molecular diagnostics, recombinant DNA technology, biochemistry, medical microbiology and computational biology, with a partial Ameerunissa scholarship.</p>
+    <p class="pf-tl-text">The return to science, and the first time I met computational biology as a subject rather than a tool.</p>
   </li>
   <li class="pf-tl-item pf-tl-research">
     <div class="pf-tl-when">Feb &ndash; Mar 2023 <span class="pf-tl-type">Training</span></div>
     <p class="pf-tl-title">Clinical microbiology internship, St. Thomas Hospital, Chennai</p>
-    <p class="pf-tl-text">Culture, Gram staining, biochemical identification and antibiotic susceptibility testing, plus haematology, clinical biochemistry and urinalysis. <a href="{{ '/lab/' | relative_url }}">Photos on the lab bench page.</a></p>
+    <p class="pf-tl-text">Twenty-three days on a hospital bench, from receiving the sample to typing the report. <a href="{{ '/lab/' | relative_url }}">Photos and methods on the lab bench page.</a></p>
   </li>
   <li class="pf-tl-item pf-tl-research">
     <div class="pf-tl-when">Aug 2023 <span class="pf-tl-type">Training</span></div>
     <p class="pf-tl-title">Food microbiology internship, Eco Tech Labs, Chennai</p>
-    <p class="pf-tl-text">Detection, enumeration and MPN testing of food samples under ISO, IS and HACCP standards in an NABL-accredited laboratory.</p>
+    <p class="pf-tl-text">My first encounter with quality control as a written, audited system rather than a good intention.</p>
   </li>
   <li class="pf-tl-item pf-tl-edu">
     <div class="pf-tl-when">2023 <span class="pf-tl-type">Education</span></div>
@@ -70,7 +70,7 @@ That question sits behind every turn in my path. I studied zoology and biotechno
   <li class="pf-tl-item pf-tl-research">
     <div class="pf-tl-when">May 2024 <span class="pf-tl-type">Training</span></div>
     <p class="pf-tl-title">Molecular biology internship, Shrimpex Biotech Services, Chennai</p>
-    <p class="pf-tl-text">Nucleic-acid extraction, NanoDrop quantification, conventional PCR and RT-qPCR, Sanger sequencing preparation and primer optimisation.</p>
+    <p class="pf-tl-text">The molecular skills that sit directly upstream of every pipeline I now write.</p>
   </li>
   <li class="pf-tl-item pf-tl-award">
     <div class="pf-tl-when">May 2024 <span class="pf-tl-type">Recognition</span></div>
@@ -79,7 +79,7 @@ That question sits behind every turn in my path. I studied zoology and biotechno
   <li class="pf-tl-item pf-tl-edu">
     <div class="pf-tl-when">2024 &ndash; 2025 <span class="pf-tl-type">Education</span></div>
     <p class="pf-tl-title">PG Diploma in Advanced Life Science Technology, SRM-DBT Platform, SRMIST</p>
-    <p class="pf-tl-text">Genomics, proteomics and biochemical techniques. My dissertation used RNA-Seq to look for <a href="{{ '/projects/hibernation-lncrna/' | relative_url }}">long non-coding RNAs that protect muscle in hibernating Arctic ground squirrels</a>.</p>
+    <p class="pf-tl-text">The year I became computational. My dissertation went looking for <a href="{{ '/projects/hibernation-lncrna/' | relative_url }}">long non-coding RNAs that protect muscle in hibernating Arctic ground squirrels</a>.</p>
   </li>
   <li class="pf-tl-item pf-tl-award">
     <div class="pf-tl-when">2025 <span class="pf-tl-type">Recognition</span></div>
@@ -121,10 +121,10 @@ That question sits behind every turn in my path. I studied zoology and biotechno
     <div class="pf-evidence"><strong>Evidence:</strong> 100% HIPAA adherence as a coder; my TB pipeline pins every container and database version and marks each report "validation build, not for clinical use" until validation is signed off.</div>
   </div>
   <div class="pf-card">
-    <span class="pf-icon"><i class="fa-solid fa-flask-vial"></i></span>
-    <h3>A bridge between bench and code</h3>
-    <p>I have done the wet-lab work my pipelines depend on, so I know what can go wrong before the data reach me.</p>
-    <div class="pf-evidence"><strong>Evidence:</strong> four laboratory placements (hospital, food, molecular and industrial AMR) before I wrote my first clinical pipeline. <a href="{{ '/lab/' | relative_url }}">See the lab bench.</a></div>
+    <span class="pf-icon"><i class="fa-solid fa-people-group"></i></span>
+    <h3>I write for the person who reads the result</h3>
+    <p>An analysis that only its author can interpret has not finished doing its job.</p>
+    <div class="pf-evidence"><strong>Evidence:</strong> my TB pipeline puts a plain-language page before the technical pages in every report, and I built a browser portal so laboratory staff can run a metagenomic analysis without the command line.</div>
   </div>
   <div class="pf-card">
     <span class="pf-icon"><i class="fa-solid fa-medal"></i></span>
@@ -150,14 +150,7 @@ That question sits behind every turn in my path. I studied zoology and biotechno
 <div class="pf-section">
 <span class="pf-kicker">Recognition</span>
 <h2>Awards and scholarships</h2>
-<div class="pf-grid">
-  <div class="pf-card"><span class="pf-icon"><i class="fa-solid fa-medal"></i></span><h4>University Gold Medal</h4><p>PG Diploma in Advanced Life Science Technology, SRMIST (2025)</p></div>
-  <div class="pf-card"><span class="pf-icon"><i class="fa-solid fa-medal"></i></span><h4>University Gold Medal</h4><p>M.Sc. Microbiology, Bharath Institute of Science and Technology (2024)</p></div>
-  <div class="pf-card"><span class="pf-icon"><i class="fa-solid fa-award"></i></span><h4>Watson Impact Scholarship for Excellence</h4><p>Biotecnika (2025&ndash;26)</p></div>
-  <div class="pf-card"><span class="pf-icon"><i class="fa-solid fa-graduation-cap"></i></span><h4>Ameerunissa Merit-cum-Means Scholarship</h4><p>Bachelor's (full coverage, 2018) and Master's (partial coverage, 2022)</p></div>
-  <div class="pf-card"><span class="pf-icon"><i class="fa-solid fa-star"></i></span><h4>Emerging Employee Award</h4><p>Episource (2021)</p></div>
-  <div class="pf-card"><span class="pf-icon"><i class="fa-solid fa-certificate"></i></span><h4>Certifications</h4><p>Next-Generation Sequencing (2025); Cell Culture Technology, NPTEL (2023); Medical Laboratory Technology (2019)</p></div>
-</div>
+<p>Two University Gold Medals, the Watson Impact Scholarship, merit-cum-means scholarships through both degrees, and an Emerging Employee Award. They are dated and listed in full on my <a href="{{ '/cv/' | relative_url }}">CV</a>.</p>
 </div>
 
 <div class="pf-callout">

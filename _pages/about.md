@@ -79,13 +79,13 @@ I have always wanted to know _how things work_, and nothing is more intricately 
     <span class="pf-more">See my goals &rarr;</span>
   </a>
 </div>
-<p class="pf-small pf-muted">Also see the <a href="{{ '/lab/' | relative_url }}">lab bench</a> page, with photographs from my clinical and food microbiology training, and my <a href="{{ '/cv/' | relative_url }}">CV</a>.</p>
+<p class="pf-small pf-muted">Also: my <a href="{{ '/skills/' | relative_url }}">skills</a>, the <a href="{{ '/lab/' | relative_url }}">lab bench</a> with photographs from my microbiology training, my <a href="{{ '/publications/' | relative_url }}">publications</a> and my <a href="{{ '/cv/' | relative_url }}">CV</a>.</p>
 </div>
 
 <div class="pf-section" id="work">
 <span class="pf-kicker">What I do</span>
 <h2>From the sample to the answer</h2>
-<p>I am comfortable along the whole path that a clinical sample takes, which is rare in a single person and useful in a team: I understand where the data come from, so I can tell when a result does not make biological sense.</p>
+<p>I am comfortable along the whole path a clinical sample takes, and that is the thread through everything on this site.</p>
 <div class="pf-flow" aria-label="From sample to clinical answer">
   <div class="pf-flow-step"><i class="fa-solid fa-flask-vial"></i><strong>Bench</strong><span>Culture, staining, AST, nucleic-acid extraction, RT-qPCR</span></div>
   <div class="pf-flow-arrow" aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></div>

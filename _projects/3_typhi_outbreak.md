@@ -74,7 +74,7 @@ flowchart TD
 
 I performed the bioinformatic analysis: genotyping, cgMLST allele calling, cgLIN code assignment and characterisation of the AMR determinant genes, and I prepared those results for the manuscript now in preparation.
 
-## What this case taught me
+## Why the method matters
 
 <div class="pf-grid">
   <div class="pf-card"><h4>Resolution decides the conclusion</h4><p>At seven loci these isolates would have looked identical to many unrelated strains. The core genome is what makes "same outbreak" a defensible statement.</p></div>

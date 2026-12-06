@@ -120,12 +120,4 @@ Pipelines that only their author can run do not help a laboratory. I built a web
 
 I designed and curated a database for metataxonomic profiling in reproductive diagnostics, focused on the **endometrial microbiome**. The composition of that community is associated with implantation and fertility outcomes, so a reference set of profiles makes an individual patient's result interpretable rather than just a list of species. Alongside it I analysed clinical RNA-Seq samples and developed an RNA-Seq-based screening assay used in infertility evaluation.
 
-## What I take from this project
-
-<div class="pf-grid">
-  <div class="pf-card"><h4>Reproducibility is a design choice</h4><p>Nextflow plus Docker, with pinned versions, is the difference between a result and a result you can defend.</p></div>
-  <div class="pf-card"><h4>Validation comes before deployment</h4><p>Every assay here has a number attached to it, including the one that is not yet good enough.</p></div>
-  <div class="pf-card"><h4>The last mile is the report</h4><p>A taxonomic table is not a diagnosis. Making the output readable is part of the engineering.</p></div>
-</div>
-
 <p class="pf-small"><a href="{{ '/work/' | relative_url }}">&larr; Back to all work</a></p>

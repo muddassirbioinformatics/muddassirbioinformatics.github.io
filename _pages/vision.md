@@ -3,7 +3,7 @@ layout: page
 title: vision
 permalink: /vision/
 nav: true
-nav_order: 4
+nav_order: 5
 description: The question I want to spend my career on, how each project so far has led to it, and the roles where I can contribute most.
 mermaid:
   enabled: true
@@ -101,13 +101,10 @@ I am open to two kinds of next step, and genuinely interested in both.
 <span class="pf-kicker">What I bring</span>
 <h2>Why I would be useful on a team</h2>
 <div class="pf-grid">
-  <div class="pf-card"><h4><i class="fa-solid fa-arrows-left-right"></i> I speak both languages</h4><p>I can discuss an extraction protocol with a technician and a variant-filtering threshold with a bioinformatician, and I understand how the first affects the second.</p></div>
   <div class="pf-card"><h4><i class="fa-solid fa-box-archive"></i> I build things that last</h4><p>Containerised, version-pinned, documented pipelines, because research that cannot be reproduced is not finished.</p></div>
+  <div class="pf-card"><h4><i class="fa-solid fa-magnifying-glass-chart"></i> I am sceptical of my own results</h4><p>I benchmark before I deploy, I say which assay is the weakest, and I mark what has not been validated. A finding I cannot defend is not worth having.</p></div>
   <div class="pf-card"><h4><i class="fa-solid fa-hand-holding-heart"></i> I work where it reaches people</h4><p>Everything on this site started as a patient sample or an outbreak. That is the kind of problem I want to keep working on.</p></div>
 </div>
 </div>
 
-<div class="pf-callout">
-<h4><i class="fa-solid fa-envelope"></i> If this overlaps with your work</h4>
-<p>I would be glad to hear from you, whether you are recruiting PhD students, hiring, or just want to talk about host&ndash;microbiome genomics. My contact details are on the <a href="{{ '/' | relative_url }}">home page</a>.</p>
-</div>
+<p class="pf-small">If this overlaps with your work, my contact details are on the <a href="{{ '/' | relative_url }}">home page</a>.</p>
