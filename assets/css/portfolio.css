@@ -76,6 +76,19 @@ h2 {
   font-family: "Fraunces", Georgia, "Times New Roman", serif;
 }
 
+/* Profile card (home page): the circular photo is visually centred in its
+   column, so the location/honours line under it should read centred too,
+   not left-aligned against the full column width; and pulled up snug under
+   the photo rather than sitting at the gem's default spacing. */
+.profile .more-info {
+  margin-top: 0.6rem;
+  text-align: center;
+  line-height: 1.6;
+}
+.profile .more-info p {
+  display: block;
+}
+
 :root {
   --pf-radius: 14px;
   --pf-gap: 1rem;
