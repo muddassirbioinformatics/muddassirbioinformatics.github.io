@@ -688,6 +688,17 @@ details.pf-details[open] > summary {
   .pf-figscroll .pf-svg {
     min-width: 580px;
   }
+  /* the figure is wider than the screen, so say so rather than letting it
+     look like the content is simply cut off */
+  .pf-figscroll::after {
+    content: "Scroll sideways to see the whole figure \2192";
+    display: block;
+    padding-top: 0.3rem;
+    font-size: 0.78rem;
+    color: var(--global-text-color-light);
+    position: sticky;
+    left: 0;
+  }
 }
 .pf-svg .ink {
   fill: var(--global-text-color);
