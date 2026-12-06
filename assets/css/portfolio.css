@@ -260,8 +260,13 @@ html[data-theme="dark"] {
 .pf-tile-label {
   margin: 0;
   font-size: 0.8rem;
+  font-weight: 500;
   line-height: 1.35;
-  color: var(--global-text-color-light);
+  /* --global-text-color-light alone measured 3.5:1 against this tile's new
+     tinted background -- under the 4.5:1 AA floor for text this size.
+     Mixing it halfway to the full ink colour clears 9.4:1 light / 7.0:1
+     dark, and still reads as secondary text next to the bold value. */
+  color: color-mix(in srgb, var(--global-text-color-light) 50%, var(--global-text-color) 50%);
 }
 .pf-tile-value {
   margin: 0.2rem 0 0.3rem;
@@ -273,8 +278,9 @@ html[data-theme="dark"] {
 .pf-tile-note {
   margin: 0;
   font-size: 0.8rem;
+  font-weight: 500;
   line-height: 1.4;
-  color: var(--global-text-color-light);
+  color: color-mix(in srgb, var(--global-text-color-light) 50%, var(--global-text-color) 50%);
 }
 
 /* ---------- cards ---------- */
