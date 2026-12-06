@@ -11,11 +11,6 @@ toc:
 
 <p class="pf-lead">A skill list is only worth reading if you can see where it was used. Below is what I work with, grouped by purpose, followed by the exact stack behind each project on this site.</p>
 
-<div class="pf-callout">
-<h4><i class="fa-solid fa-circle-info"></i> How to read this</h4>
-<p>Everything here has been used on real data, either in a diagnostics laboratory, in a dissertation or in a pipeline I have released. Nothing is listed because I have read about it, and there are no self-rated percentage bars, because they mean nothing to a reviewer.</p>
-</div>
-
 <div class="pf-section" id="computational">
 <span class="pf-kicker">Domain 1</span>
 <h2>Workflows and engineering</h2>

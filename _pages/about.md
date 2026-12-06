@@ -172,7 +172,7 @@ I am a <strong>bioinformatician with wet-lab hands</strong>. I trained as a micr
 
 I have always wanted to know _how things work_, and nothing is more intricately put together than the human body and the microbes that live with it. That curiosity took me from zoology to microbiology, out of a job in medical coding and back into research, and now into clinical genomics, where I work on **metagenomics, pathogen whole-genome sequencing, human variant analysis and transcriptomics**.
 
-<span class="pf-status"><span class="pf-dot" aria-hidden="true"></span><span>Open to <strong>PhD positions</strong> and <strong>bioinformatics / R&amp;D roles</strong> in genomics</span></span>
+<span class="pf-status"><span class="pf-dot" aria-hidden="true"></span><span>Open to <strong>PhD positions</strong>, <strong>Research Associate</strong> and <strong>Project Associate</strong> roles, and <strong>bioinformatics / R&amp;D roles</strong> in genomics</span></span>
 
 <div class="pf-tiles pf-clear" role="list">
   <div class="pf-tile" role="listitem">

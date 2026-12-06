@@ -78,13 +78,19 @@ flowchart LR
 
 ## What I am looking for
 
-I am open to two kinds of next step, and genuinely interested in both.
+I am open to several kinds of next step, and genuinely interested in all of them.
 
 <div class="pf-grid pf-grid-2">
   <div class="pf-card">
     <span class="pf-icon"><i class="fa-solid fa-graduation-cap"></i></span>
     <h3>A PhD position</h3>
     <p>In host&ndash;microbiome interaction, regulatory genomics, computational genomics or translational microbiome science. I would bring a working knowledge of clinical sequencing data, pipeline engineering, and the wet lab that produces the samples.</p>
+    <div class="pf-evidence">Download my <a href="{{ '/assets/pdf/Mohammed_Muddassir_Iqbal_Academic_CV.pdf' | relative_url }}">academic CV</a>.</div>
+  </div>
+  <div class="pf-card">
+    <span class="pf-icon"><i class="fa-solid fa-flask"></i></span>
+    <h3>A Research Associate or Project Associate role</h3>
+    <p>On a funded research project in microbiome science, pathogen genomics or regulatory genomics, where I can keep working hands-on with sequencing data while contributing to the project's own publications and grant deliverables.</p>
     <div class="pf-evidence">Download my <a href="{{ '/assets/pdf/Mohammed_Muddassir_Iqbal_Academic_CV.pdf' | relative_url }}">academic CV</a>.</div>
   </div>
   <div class="pf-card">
