@@ -246,8 +246,13 @@ html[data-theme="dark"] {
   margin: 1.4rem 0 1.8rem;
 }
 .pf-tile {
-  background: var(--global-card-bg-color);
+  /* A flat card-coloured box with grey-on-grey text read as dull: a faint
+     accent-tinted background and a coloured top edge give it some weight,
+     and the one number that matters on a stat tile carries the accent,
+     instead of everything on the tile being the same two greys. */
+  background: color-mix(in srgb, var(--global-theme-color) 6%, var(--global-card-bg-color));
   border: 1px solid var(--global-divider-color);
+  border-top: 3px solid var(--global-theme-color);
   border-radius: var(--pf-radius);
   padding: 0.95rem 1.05rem;
   box-shadow: var(--pf-shadow);
@@ -261,9 +266,9 @@ html[data-theme="dark"] {
 .pf-tile-value {
   margin: 0.2rem 0 0.3rem;
   font-size: 1.85rem;
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.1;
-  color: var(--global-text-color);
+  color: var(--global-theme-color);
 }
 .pf-tile-note {
   margin: 0;
