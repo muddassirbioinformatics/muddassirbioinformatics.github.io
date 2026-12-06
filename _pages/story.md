@@ -24,75 +24,120 @@ That question sits behind every turn in my path. I studied zoology and biotechno
 </ul>
 <ul class="pf-timeline">
   <li class="pf-tl-item pf-tl-edu">
-    <div class="pf-tl-when">2013 <span class="pf-tl-type">Education</span></div>
-    <p class="pf-tl-title">Honorary Diploma in Computer Applications</p>
+    <span class="pf-tl-type">Education</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">2013</div>
+      <p class="pf-tl-title">Honorary Diploma in Computer Applications</p>
     <p class="pf-tl-text">An early start with computers, years before they became my main laboratory instrument.</p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-edu">
-    <div class="pf-tl-when">2018 &ndash; 2021 <span class="pf-tl-type">Education</span></div>
-    <p class="pf-tl-title">B.Sc. Advanced Zoology and Biotechnology, The New College, Chennai</p>
+    <span class="pf-tl-type">Education</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">2018 &ndash; 2021</div>
+      <p class="pf-tl-title">B.Sc. Advanced Zoology and Biotechnology, The New College, Chennai</p>
     <p class="pf-tl-text">Where the curiosity got its first formal shape. I graduated in the top 5% of my class, on a full merit-cum-means scholarship.</p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-edu">
-    <div class="pf-tl-when">2019 <span class="pf-tl-type">Education</span></div>
-    <p class="pf-tl-title">Diploma in Medical Laboratory Technology</p>
+    <span class="pf-tl-type">Education</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">2019</div>
+      <p class="pf-tl-title">Diploma in Medical Laboratory Technology</p>
     <p class="pf-tl-text">Earned alongside my degree: my first formal training in how a clinical laboratory works.</p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-work">
-    <div class="pf-tl-when">Aug 2021 &ndash; May 2022 <span class="pf-tl-type">Work</span></div>
-    <p class="pf-tl-title">Junior Medical Coder, Episource, Chennai</p>
+    <span class="pf-tl-type">Work</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">Aug 2021 &ndash; May 2022</div>
+      <p class="pf-tl-title">Junior Medical Coder, Episource, Chennai</p>
     <p class="pf-tl-text">Coded high volumes of patient medical records with 100% adherence to HIPAA guidelines, and received the company's <strong>Emerging Employee Award</strong> (2021).</p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-edu">
-    <div class="pf-tl-when">2022 &ndash; 2024 <span class="pf-tl-type">Education</span></div>
-    <p class="pf-tl-title">M.Sc. Microbiology, Bharath Institute of Science and Technology, Chennai</p>
+    <span class="pf-tl-type">Education</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">2022 &ndash; 2024</div>
+      <p class="pf-tl-title">M.Sc. Microbiology, Bharath Institute of Science and Technology, Chennai</p>
     <p class="pf-tl-text">The return to science, and the first time I met computational biology as a subject rather than a tool.</p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-research">
-    <div class="pf-tl-when">Feb &ndash; Mar 2023 <span class="pf-tl-type">Training</span></div>
-    <p class="pf-tl-title">Clinical microbiology internship, St. Thomas Hospital, Chennai</p>
+    <span class="pf-tl-type">Training</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">Feb &ndash; Mar 2023</div>
+      <p class="pf-tl-title">Clinical microbiology internship, St. Thomas Hospital, Chennai</p>
     <p class="pf-tl-text">Twenty-three days on a hospital bench, from receiving the sample to typing the report. <a href="{{ '/lab/' | relative_url }}">Photos and methods on the lab bench page.</a></p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-research">
-    <div class="pf-tl-when">Aug 2023 <span class="pf-tl-type">Training</span></div>
-    <p class="pf-tl-title">Food microbiology internship, Eco Tech Labs, Chennai</p>
+    <span class="pf-tl-type">Training</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">Aug 2023</div>
+      <p class="pf-tl-title">Food microbiology internship, Eco Tech Labs, Chennai</p>
     <p class="pf-tl-text">My first encounter with quality control as a written, audited system rather than a good intention.</p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-edu">
-    <div class="pf-tl-when">2023 <span class="pf-tl-type">Education</span></div>
-    <p class="pf-tl-title">Certificate in Cell Culture Technology (NPTEL)</p>
+    <span class="pf-tl-type">Education</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">2023</div>
+      <p class="pf-tl-title">Certificate in Cell Culture Technology (NPTEL)</p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-research">
-    <div class="pf-tl-when">Jan &ndash; May 2024 <span class="pf-tl-type">Research</span></div>
-    <p class="pf-tl-title">M.Sc. dissertation: synergistic antimicrobials against MRSA</p>
+    <span class="pf-tl-type">Research</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">Jan &ndash; May 2024</div>
+      <p class="pf-tl-title">M.Sc. dissertation: synergistic antimicrobials against MRSA</p>
     <p class="pf-tl-text">Green-synthesised silver nanoparticles from <em>Nigella sativa</em> seed and conjugated them with linezolid, so that roughly fourteen times less antibiotic achieved the same inhibition of a clinical MRSA isolate. Guided by Dr. R. Senthil Kumaran at BIHER, with industrial AMR work at Avigen Biotech (Feb&ndash;Mar 2024). <a href="{{ '/projects/mrsa-synergy/' | relative_url }}">Read the case study.</a></p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-research">
-    <div class="pf-tl-when">May 2024 <span class="pf-tl-type">Training</span></div>
-    <p class="pf-tl-title">Molecular biology internship, Shrimpex Biotech Services, Chennai</p>
+    <span class="pf-tl-type">Training</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">May 2024</div>
+      <p class="pf-tl-title">Molecular biology internship, Shrimpex Biotech Services, Chennai</p>
     <p class="pf-tl-text">A month at a molecular biology kit and sequencing-services company, learning the steps that sit directly upstream of every pipeline I now write: silica spin-column nucleic-acid extraction, using a benchtop centrifuge properly, NanoDrop purity checks, RT-qPCR with SYBR Green, primer optimisation and Sanger sequencing preparation. <a href="{{ '/lab/#molecular' | relative_url }}">The methods, with diagrams, are on the lab bench page.</a></p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-award">
-    <div class="pf-tl-when">May 2024 <span class="pf-tl-type">Recognition</span></div>
-    <p class="pf-tl-title">University Gold Medal, M.Sc. Microbiology (CGPA 9.11/10)</p>
+    <span class="pf-tl-type">Recognition</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">May 2024</div>
+      <p class="pf-tl-title">University Gold Medal, M.Sc. Microbiology (CGPA 9.11/10)</p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-edu">
-    <div class="pf-tl-when">2024 &ndash; 2025 <span class="pf-tl-type">Education</span></div>
-    <p class="pf-tl-title">PG Diploma in Advanced Life Science Technology, SRM-DBT Platform, SRMIST</p>
+    <span class="pf-tl-type">Education</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">2024 &ndash; 2025</div>
+      <p class="pf-tl-title">PG Diploma in Advanced Life Science Technology, SRM-DBT Platform, SRMIST</p>
     <p class="pf-tl-text">The year I became computational. My dissertation went looking for <a href="{{ '/projects/hibernation-lncrna/' | relative_url }}">long non-coding RNAs that protect muscle in hibernating Arctic ground squirrels</a>.</p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-award">
-    <div class="pf-tl-when">2025 <span class="pf-tl-type">Recognition</span></div>
-    <p class="pf-tl-title">University Gold Medal, PG Diploma (CGPA 8.83/10); Certification in Next-Generation Sequencing; Watson Impact Scholarship for Excellence (Biotecnika, 2025&ndash;26)</p>
+    <span class="pf-tl-type">Recognition</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">2025</div>
+      <p class="pf-tl-title">University Gold Medal, PG Diploma (CGPA 8.83/10); Certification in Next-Generation Sequencing; Watson Impact Scholarship for Excellence (Biotecnika, 2025&ndash;26)</p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-work">
-    <div class="pf-tl-when">Feb 2026 &ndash; present <span class="pf-tl-type">Work</span></div>
-    <p class="pf-tl-title">Junior Bioinformatician, Anderson Diagnostics and Labs, Chennai</p>
+    <span class="pf-tl-type">Work</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">Feb 2026 &ndash; present</div>
+      <p class="pf-tl-title">Junior Bioinformatician, Anderson Diagnostics and Labs, Chennai</p>
     <p class="pf-tl-text">Clinical metagenomics, TB and <em>Salmonella</em> Typhi genomics, human germline variant analysis and clinical databases. <a href="{{ '/work/' | relative_url }}">See the work.</a></p>
+    </div>
   </li>
   <li class="pf-tl-item pf-tl-research">
-    <div class="pf-tl-when">Nov 2026 <span class="pf-tl-type">Research</span></div>
-    <p class="pf-tl-title">Released Moh_MTB and Moh_Vir as open-source pipelines</p>
+    <span class="pf-tl-type">Research</span>
+    <div class="pf-tl-body">
+      <div class="pf-tl-when">Nov 2026</div>
+      <p class="pf-tl-title">Released Moh_MTB and Moh_Vir as open-source pipelines</p>
+    </div>
   </li>
 </ul>
 </div>
