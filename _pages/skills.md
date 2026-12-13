@@ -34,7 +34,7 @@ toc:
 <h2>Human genomics and transcriptomics</h2>
 <p>Reading the host side: variants in a genome, and which transcripts respond to a condition.</p>
 <ul class="pf-chips">
-  <li>GATK Best Practices germline workflow</li><li>FASTQ &rarr; BAM &rarr; VCF</li><li>Duplicate marking</li><li>Base quality score recalibration</li><li>HaplotypeCaller</li><li>VCF filtering</li><li>Functional annotation and variant prioritisation</li><li>RNA-Seq</li><li>Differential gene expression</li><li>Transcript assembly</li><li>lncRNA discovery and classification</li><li>Coding-potential filtering</li><li>Target-gene prediction (cis, antisense, same-strand)</li><li>Alignment and coverage QC</li>
+  <li>Sentieon primary and secondary analysis</li><li>FASTQ &rarr; BAM &rarr; VCF</li><li>Duplicate marking</li><li>Base quality score recalibration</li><li>Variant calling</li><li>RNA-Seq</li><li>Differential gene expression</li><li>Transcript assembly</li><li>lncRNA discovery and classification</li><li>Coding-potential filtering</li><li>Target-gene prediction (cis, antisense, same-strand)</li><li>Alignment and coverage QC</li>
 </ul>
 </div>
 
@@ -70,7 +70,7 @@ toc:
 </tr>
 <tr>
   <td><a href="{{ '/projects/human-variants/' | relative_url }}"><strong>Human germline variant analysis</strong></a><br><span class="pf-small pf-muted">Anderson Diagnostics</span></td>
-  <td>fastp, BWA-MEM, duplicate marking, GATK BQSR, GATK HaplotypeCaller, VCF filtering, functional annotation, variant prioritisation</td>
+  <td>Sentieon pipeline: fastp, alignment, duplicate marking, quality score recalibration, variant calling (primary and secondary analysis, handed off to the tertiary analysis team)</td>
 </tr>
 <tr>
   <td><a href="{{ '/projects/viral-metagenomics/' | relative_url }}"><strong>Moh_Vir &mdash; virus detection</strong></a><br><span class="pf-small pf-muted">Open source</span></td>

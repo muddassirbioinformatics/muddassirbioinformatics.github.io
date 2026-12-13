@@ -2,11 +2,11 @@
 layout: page
 title: Human germline variant analysis
 permalink: /projects/human-variants/
-description: "GATK Best Practices from FASTQ to annotated VCF, and the question I am now asking with it: does host genetic variation shape the microbiome?"
+description: "Sentieon-based primary and secondary analysis from FASTQ to BAM/VCF, and the question I am now asking with the data it produces: does host genetic variation shape the microbiome?"
 category: clinical
 importance: 4
 icon: fa-solid fa-dna
-tags: [GATK, BWA-MEM, BQSR, HaplotypeCaller, Variant annotation]
+tags: [Sentieon, BWA-MEM, Quality recalibration, Variant calling]
 mermaid:
   enabled: true
   zoomable: false
@@ -14,7 +14,7 @@ toc:
   sidebar: left
 ---
 
-<p class="pf-lead">Finding the handful of meaningful differences between one person's genome and the reference is a well-trodden path, and that is exactly why it has to be walked carefully. I run the GATK Best Practices workflow from raw reads to an annotated, filtered variant list.</p>
+<p class="pf-lead">Finding the handful of meaningful differences between one person's genome and the reference is a well-trodden path, and that is exactly why it has to be walked carefully. As part of the primary and secondary analysis team, I run this workflow on Sentieon from raw reads to an analysis-ready BAM and VCF, which then goes to the tertiary analysis team for filtering, annotation and clinical interpretation.</p>
 
 ## The workflow
 
@@ -23,13 +23,12 @@ flowchart LR
     A["FASTQ<br/>short reads"] --> B["Read QC and trimming<br/>fastp"]
     B --> C["Alignment to the<br/>human reference<br/>BWA-MEM"]
     C --> D["Mark duplicates"]
-    D --> E["Base quality score<br/>recalibration (BQSR)"]
+    D --> E["Base quality score<br/>recalibration"]
     E --> F["Analysis-ready BAM"]
-    F --> G["Variant calling<br/>HaplotypeCaller"]
-    G --> H["Raw VCF<br/>SNVs and indels"]
-    H --> I["Variant filtering"]
-    I --> J["Functional annotation"]
-    J --> K["Prioritised variant list"]
+    F --> G["Variant calling<br/>Sentieon"]
+    G --> H["VCF<br/>SNVs and indels"]
+    H --> I["Handed to the<br/>tertiary analysis team"]
+    I --> J["Filtering, annotation<br/>and interpretation"]
 ```
 
 ### Why each step earns its place
@@ -44,12 +43,12 @@ flowchart LR
     <p>Sequencers systematically over- or under-estimate their own confidence depending on context. BQSR corrects those patterns empirically, so the caller's probabilities mean what they say.</p>
   </div>
   <div class="pf-card">
-    <h4><i class="fa-solid fa-align-left"></i> Local reassembly in HaplotypeCaller</h4>
+    <h4><i class="fa-solid fa-align-left"></i> Local reassembly in variant calling</h4>
     <p>Rather than reading each position independently, the caller reassembles active regions, which is what makes indels and clustered variants reliable.</p>
   </div>
   <div class="pf-card">
-    <h4><i class="fa-solid fa-filter"></i> Filtering and annotation</h4>
-    <p>A raw VCF holds millions of variants. Filtering removes the technical artefacts; annotation adds the gene, consequence and population frequency that turn a coordinate into a candidate.</p>
+    <h4><i class="fa-solid fa-people-arrows"></i> Handoff to tertiary analysis</h4>
+    <p>A raw VCF holds millions of variants. Filtering removes the technical artefacts; annotation adds the gene, consequence and population frequency that turn a coordinate into a candidate. That interpretation step is run by the tertiary analysis team downstream of the BAM/VCF I produce.</p>
   </div>
 </div>
 
