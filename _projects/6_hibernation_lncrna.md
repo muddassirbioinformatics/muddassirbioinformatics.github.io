@@ -2,7 +2,7 @@
 layout: page
 title: lncRNAs in hibernating muscle
 permalink: /projects/hibernation-lncrna/
-description: "My dissertation: how do Arctic ground squirrels keep their muscle through months of torpor? An RNA-Seq search that recovered ~100 novel long non-coding RNAs and narrowed them to 19 that respond."
+description: "My dissertation: how do Arctic ground squirrels keep their muscle through months of torpor? An RNA-Seq search for long non-coding RNAs that found 19 whose expression changes in torpor."
 category: research
 importance: 1
 icon: fa-solid fa-snowflake
@@ -122,17 +122,16 @@ flowchart TD
 </div>
 
 <div class="pf-tiles">
-  <div class="pf-tile"><p class="pf-tile-label">Novel lncRNA candidates recovered</p><p class="pf-tile-value">~100</p><p class="pf-tile-note">Non-coding by both FEELnc and CPC2, absent from the reference annotation</p></div>
   <div class="pf-tile"><p class="pf-tile-label">Differentially expressed, Summer vs Late Torpor</p><p class="pf-tile-value">19</p><p class="pf-tile-note">8 higher in torpor, 11 lower (mean |log<sub>2</sub>FC| &gt; 2)</p></div>
   <div class="pf-tile"><p class="pf-tile-label">Differentially expressed, Summer vs Entering Torpor</p><p class="pf-tile-value">43</p><p class="pf-tile-note">Secondary comparison</p></div>
-  <div class="pf-tile"><p class="pf-tile-label">Protein-coding targets predicted</p><p class="pf-tile-value">23</p><p class="pf-tile-note">By cis proximity, antisense or same-strand overlap</p></div>
+  <div class="pf-tile"><p class="pf-tile-label">Protein-coding targets predicted</p><p class="pf-tile-value">22</p><p class="pf-tile-note">By cis proximity, antisense or same-strand overlap</p></div>
 </div>
 
-## Result: from a hundred candidates to nineteen that matter
+## Result: nineteen lncRNAs that change in torpor
 
-The consensus filter left roughly **100 novel lncRNA candidates** in the skeletal-muscle transcriptome: transcripts over 200 nucleotides that both FEELnc and CPC2 judged non-coding, and that the reference annotation did not already know about. That is the discovery set.
+The consensus filter kept only transcripts over 200 nucleotides that both FEELnc and CPC2 judged non-coding. That is the high-confidence candidate set.
 
-Most of them do not change between seasons, and a transcript that does not change is hard to connect to an adaptation. So the second question is which of those hundred actually respond. Comparing Summer Active with Late Torpor and keeping a mean log<sub>2</sub> fold change of at least 2 in either direction narrows the hundred to **19 differentially expressed lncRNAs**: 8 higher in torpor and 11 lower. Those 19 are the ones carried into target prediction below.
+A transcript that does not change between seasons is hard to connect to an adaptation. So the next question is which candidates actually respond. Comparing Summer Active with Late Torpor and keeping a mean log<sub>2</sub> fold change of at least 2 in either direction leaves **19 differentially expressed lncRNAs**: 8 higher in torpor and 11 lower. Those 19 are the ones carried into target prediction below.
 
 <div class="pf-figscroll">
 <svg class="pf-svg" viewBox="0 0 720 476" role="img" aria-labelledby="dgeTitle dgeDesc" style="max-width:720px">
@@ -283,10 +282,9 @@ A differentially expressed lncRNA is only interesting if you can say what it mig
   <div class="pf-dir pf-dir-up">
     <h4><span class="pf-dir-mark" aria-hidden="true"></span>Higher in torpor &mdash; protect and maintain</h4>
     <div class="pf-theme">
-      <div class="pf-theme-name">Mitochondria, lipids and oxidative stress</div>
+      <div class="pf-theme-name">Mitochondria and lipids</div>
       <span class="pf-gene"><i>ACAD10</i> <small>fatty-acid oxidation</small></span>
       <span class="pf-gene"><i>DGKG</i> <small>lipid signalling</small></span>
-      <span class="pf-gene"><i>TMBIM1</i> <small>anti-apoptotic, stress protection</small></span>
     </div>
     <div class="pf-theme">
       <div class="pf-theme-name">Cytoskeleton and structure</div>
@@ -339,9 +337,7 @@ A differentially expressed lncRNA is only interesting if you can say what it mig
 
 The two lists split along a coherent line, and that coherence is the main result.
 
-Two of the up-regulated transcripts' targets, **DGKG and TMBIM1**, are antioxidant and metabolic genes. Co-expression with those is the most suggestive single observation in the study, because it points at a mechanism for limiting the accumulation of reactive oxygen species during months of inactivity, which is one of the things that damages muscle in an animal that cannot do this.
-
-More broadly, the lncRNAs that **rise** in torpor sit next to genes for mitochondrial fatty-acid oxidation, lipid signalling, cytoskeletal integrity and transcriptional control: exactly the functions an animal would need to keep running if it intends to preserve muscle architecture and burn fat while doing almost nothing else. The ones that **fall** sit next to genes for ubiquitination, glycosylation, splicing and ion transport: energy-hungry housekeeping that a torpid animal can afford to dial down, and, in the case of the ubiquitin pathway, the very machinery that drives disuse atrophy in species that cannot resist it.
+The lncRNAs that **rise** in torpor sit next to genes for mitochondrial fatty-acid oxidation, lipid signalling, cytoskeletal integrity and transcriptional control: exactly the functions an animal would need to keep running if it intends to preserve muscle architecture and burn fat while doing almost nothing else. The ones that **fall** sit next to genes for ubiquitination, glycosylation, splicing and ion transport: energy-hungry housekeeping that a torpid animal can afford to dial down, and, in the case of the ubiquitin pathway, the very machinery that drives disuse atrophy in species that cannot resist it.
 
 <div class="pf-callout">
 <h4><i class="fa-solid fa-scale-unbalanced"></i> What this does and does not show</h4>
